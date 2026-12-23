@@ -1,0 +1,3 @@
+services:
+  ledgerguard: { build: ./ledgerguard }
+  carebridge: { build: ./carebridge }

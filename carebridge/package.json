@@ -1,0 +1,1 @@
+{"name":"carebridge","private":true,"scripts":{"test":"playwright test","smoke":"playwright test --grep @smoke","typecheck":"tsc --noEmit"},"devDependencies":{"@axe-core/playwright":"4.10.2","@playwright/test":"^1.66.1","@types/node":"22.18.0","playwright-core":"^1.66.1","typescript":"5.9.2"}}
